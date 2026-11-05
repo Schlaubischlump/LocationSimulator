@@ -1,4 +1,4 @@
-name: Close Stale Issues and PRs
+name: Manage stale issues
 
 on:
   push:
@@ -7,15 +7,11 @@ on:
     branches-ignore:
       - dependabot/**
   schedule:
-    # Once every day at midnight UTC
     - cron: "0 0 * * *"
   issue_comment:
+  workflow_dispatch:
 
 permissions: {}
-
-defaults:
-  run:
-    shell: bash -xeuo pipefail {0}
 
 concurrency:
   group: stale-issues

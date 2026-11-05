@@ -1,19 +1,20 @@
 name: Bug Report
 title: "[BUG] - [Short description of the bug]"
-description: Create a report to help us improve.
+description: Report a reproducible bug.
+type: "Bug"
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
         **Before reporting a bug make sure that:**
-        1. You are not using a beta version of iOS — beta versions are not supported.
+        1. You are not using a beta version of iOS - beta versions are not supported.
         2. You can access your iOS device from Finder.
         3. You tried both the USB and Wi-Fi connection.
   - type: textarea
     attributes:
       label: Describe the bug
-      description: A clear and concise description of what the bug is.
+      description: A clear and concise description of what the bug is, including any error messages.
     validations:
       required: true
   - type: textarea
