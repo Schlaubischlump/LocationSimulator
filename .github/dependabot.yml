@@ -13,3 +13,8 @@ updates:
       - dependency-type: all
     cooldown:
       default-days: 7
+  - package-ecosystem: gitsubmodule
+    directory: "/"
+    schedule:
+      interval: weekly
+      timezone: Etc/UTC

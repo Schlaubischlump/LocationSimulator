@@ -11,6 +11,7 @@ body:
         1. You are not using a beta version of iOS - beta versions are not supported.
         2. You can access your iOS device from Finder.
         3. You tried both the USB and Wi-Fi connection.
+        4. Your device runs iOS 16 or earlier. This app does not support iOS 17 and later; use [LocationSimulator2](https://github.com/Schlaubischlump/LocationSimulator2) instead.
   - type: textarea
     attributes:
       label: Describe the bug
@@ -44,31 +45,31 @@ body:
   - type: input
     attributes:
       label: macOS version
-      placeholder: "e.g. 12.3 Monterey"
+      placeholder: "e.g. 15.5 Sequoia"
     validations:
       required: true
   - type: input
     attributes:
       label: LocationSimulator version
-      placeholder: "e.g. 0.1.9.2"
+      placeholder: "e.g. 0.2.2"
     validations:
       required: true
   - type: input
     attributes:
       label: Xcode version
       description: If installed. If you don't know what this is, you can skip it.
-      placeholder: "e.g. 13.3"
+      placeholder: "e.g. 16.4"
   - type: markdown
     attributes:
       value: "### Smartphone"
   - type: input
     attributes:
       label: Device
-      placeholder: "e.g. iPhone 6"
+      placeholder: "e.g. iPhone 13"
   - type: input
     attributes:
       label: iOS version
-      placeholder: "e.g. iOS 14.3"
+      placeholder: "e.g. iOS 16.7"
   - type: textarea
     attributes:
       label: Additional context
