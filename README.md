@@ -219,4 +219,4 @@ Look at the [Projects](https://github.com/Schlaubischlump/LocationSimulator/proj
 - [@devmaximilian](https://github.com/devmaximilian) for the Swedish localization.
 - [@Black-Dragon-Spirit](https://github.com/Black-Dragon-Spirit) for the Dutch localization.
 - [@Chuck3CZ](https://github.com/Chuck3CZ) for the Czech localization.
-- [@bslatyer](https://github.com/bslatyer) for debugging support and quick responses when new issues arise.
+- [@xmarqs](https://github.com/xmarqs) for debugging support and quick responses when new issues arise.
