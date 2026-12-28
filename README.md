@@ -194,7 +194,9 @@ The whole project is licensed under the [GNU General Public License version 3](L
 
 ## Contribute
 
-Since I maintain this project in my free time, I always appreciate any help I get. Even if you are not a programmer and do not know anything about coding, you can still help out. It would be great if more languages were available - if you know another language and are willing to invest some time, please [open a translation request](https://github.com/Schlaubischlump/LocationSimulator/issues/65)! You can find the existing localization files [here](https://github.com/Schlaubischlump/LocationSimulator-Localization). I want this software to be as stable as possible; if you find any bugs, please report them by opening a new issue. If you are a programmer, feel free to contribute bug fixes or new features. Please run SwiftLint on your code before submitting pull requests.
+Since I maintain this project in my free time, I always appreciate any help I get. Even if you are not a programmer and do not know anything about coding, you can still help out. It would be great if more languages were available - if you know another language and are willing to invest some time, please [open a translation request](https://github.com/Schlaubischlump/LocationSimulator/issues/65)! You can find the existing localization files [here](https://github.com/Schlaubischlump/LocationSimulator-Localization). I want this software to be as stable as possible; if you find any bugs, please report them by opening a new issue. If you are a programmer, feel free to contribute bug fixes or new features. For anything bigger than a small bug fix, please open an issue first so we can agree on the approach. Please run SwiftLint on your code before submitting pull requests.
+
+Using AI? Follow [AGENTS.md](AGENTS.md): start your issue or PR with its `AI-assisted:` line, read everything before you submit it, and keep to one AI-assisted PR at a time. PRs that no person has read will be closed without review.
 
 While you are here, consider leaving a GitHub star - it keeps me motivated.
 
@@ -219,4 +221,4 @@ Look at the [Projects](https://github.com/Schlaubischlump/LocationSimulator/proj
 - [@devmaximilian](https://github.com/devmaximilian) for the Swedish localization.
 - [@Black-Dragon-Spirit](https://github.com/Black-Dragon-Spirit) for the Dutch localization.
 - [@Chuck3CZ](https://github.com/Chuck3CZ) for the Czech localization.
-- [@xmarqs](https://github.com/xmarqs) for debugging support and quick responses when new issues arise.
+- [@ajmarqs](https://github.com/ajmarqs) for debugging support and quick responses when new issues arise.
